@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Testo</string>
+    <string name="tagline">Practice smart. Conquer every exam.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="sign_out">Sign out</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_mocks">Mocks</string>
+    <string name="nav_leaderboard">Ranking</string>
+    <string name="nav_progress">Profile</string>
+    <string name="cd_testo_logo">Testo logo</string>
+    <string name="cd_profile_avatar">Student profile photo</string>
+    <string name="cd_bookmark">Toggle question bookmark</string>
+    <string name="cd_palette">Open question palette</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="daily_goal_title">Daily Study Goal</string>
+    <string name="quick_practice">Quick Practice</string>
+    <string name="start_mock_test">Start Mock Test</string>
+    <string name="custom_mock_builder">Custom Mock Builder</string>
+    <string name="submit_exam">Submit Exam</string>
+    <string name="no_attempts_title">No mock tests taken yet</string>
+    <string name="no_attempts_hint">Take a timed mock test to see your score breakdown and track improvement over time.</string>
+    <string name="no_bookmarks_title">No saved questions yet</string>
+    <string name="no_bookmarks_hint">Tap the bookmark icon during MCQ practice to save tricky questions for quick revision.</string>
+    <string name="change_class_group">Change Class / Group</string>
+    <string name="cd_change_class_group">Change selected class and group</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_about">About</string>
+    <string name="cd_about_owner">About Testo</string>
+</resources>
