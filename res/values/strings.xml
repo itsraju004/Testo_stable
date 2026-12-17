@@ -5,11 +5,11 @@
     <string name="continue_as_guest">Continue as Guest</string>
     <string name="signing_in">Signing in…</string>
     <string name="sign_out">Sign out</string>
-    <string name="nav_home">Home</string>
-    <string name="nav_practice">Practice</string>
-    <string name="nav_mocks">Mocks</string>
-    <string name="nav_leaderboard">Ranking</string>
-    <string name="nav_progress">Profile</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_practice">প্র্যাকটিস</string>
+    <string name="nav_mocks">মক</string>
+    <string name="nav_leaderboard">র‍্যাংকিং</string>
+    <string name="nav_progress">প্রোফাইল</string>
     <string name="cd_testo_logo">Testo logo</string>
     <string name="cd_profile_avatar">Student profile photo</string>
     <string name="cd_bookmark">Toggle question bookmark</string>
